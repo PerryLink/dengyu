@@ -1,10 +1,10 @@
 # dengyu
 
-> Famling / 灯屿 — name reservation for the Famling companion platform.
+> Name reservation. Canonical project: **Famling / 留屿园**.
 
-This repository reserves the `dengyu` name while the Famling project is being built.
+This repository/package only reserves the `dengyu` name. Everything points to:
 
-- Main project: https://github.com/PerryLink/famling
-- npm: `dengyu`
-- Status: name reserved, 2026-11-14
-- License: MIT
+- https://github.com/PerryLink/famling
+- https://www.npmjs.com/package/famling
+
+Status: name reserved, 2026-11-14. License: MIT.
